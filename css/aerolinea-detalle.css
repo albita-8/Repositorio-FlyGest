@@ -1,0 +1,16 @@
+/* FLYGEST · Páginas de aerolínea (Ryanair, easyJet, Vueling, Wizz Air, Air Europa, British Airways) */
+.airline-page { padding: 28px 0 64px; }
+.breadcrumb { font-size: 14px; line-height: 21px; color: var(--primary-600); }
+.breadcrumb a { font-weight: 700; color: var(--primary-400); }
+.breadcrumb a:hover { text-decoration: underline; }
+
+.airline-detail { display: grid; grid-template-columns: 1fr 559px; gap: 73px; margin-top: 39px; align-items: start; }
+.airline-info h1 { margin-top: 18px; font-size: clamp(40px, 5vw, 54px); line-height: 1.08; }
+.airline-info .intro { margin-top: 18px; max-width: 474px; font-size: 16px; line-height: 24px; color: var(--primary-600); }
+.airline-logo { margin-top: 24px; width: min(509px, 100%); aspect-ratio: 509 / 240; object-fit: cover; border-radius: var(--radius-image); }
+.airline-actions { display: flex; flex-wrap: wrap; gap: 24px 16px; margin-top: 23px; }
+.airline-actions .btn-outline { min-height: 49px; }
+.airline-faq .accordion { gap: 12px; }
+.airline-disclaimer { margin-top: 20px; max-width: 551px; font-size: 12px; line-height: 18px; color: var(--primary-600); }
+
+@media (max-width: 1100px) { .airline-detail { grid-template-columns: 1fr; gap: 40px; } }

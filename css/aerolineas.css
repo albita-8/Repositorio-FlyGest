@@ -1,0 +1,18 @@
+/* FLYGEST · Aerolíneas (listado) */
+.airlines { padding: 56px 0 72px; }
+.airlines h1 { margin-top: 17px; max-width: 682px; }
+.airlines .lead { margin-top: 18px; max-width: 515px; }
+.airline-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px 24px; margin-top: 52px; }
+.airline-card {
+  display: flex; flex-direction: column; min-height: 255px; padding: 27px;
+  transition: transform .2s, box-shadow .2s, border-color .2s;
+}
+.airline-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-1); border-color: var(--primary-300); }
+.airline-card h2 { margin-top: 21px; font: 700 19px/28.5px var(--font-title); }
+.airline-card p { margin-top: 6px; font-size: 14.5px; line-height: 21.75px; color: var(--primary-600); max-width: 297px; }
+.airline-card .more {
+  display: flex; justify-content: space-between; margin-top: auto; padding-top: 14px;
+  font-size: 13px; line-height: 19.5px; font-weight: 700; color: var(--primary-400);
+}
+@media (max-width: 960px) { .airline-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .airline-grid { grid-template-columns: 1fr; } }

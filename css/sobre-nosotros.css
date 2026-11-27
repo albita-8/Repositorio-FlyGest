@@ -1,0 +1,21 @@
+/* FLYGEST · Sobre nosotros */
+.about-hero { padding: 59px 0 70px; }
+.about-grid { display: grid; grid-template-columns: 1fr 559px; gap: 48px; align-items: center; }
+.about-hero h1 { margin-top: 18px; }
+.about-hero p.lead { margin-top: 18px; max-width: 503px; font-size: 16px; line-height: 24px; }
+.about-media img { width: 100%; aspect-ratio: 559 / 340; object-fit: cover; border-radius: var(--radius-image); }
+
+.steps-band { padding: 72px 0 72px; background: var(--primary-050); }
+.steps-band h2 { margin-top: 12px; max-width: 630px; }
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 28px; }
+.step { padding: 27px; min-height: 214px; }
+.step .num { font: 400 19px/28.5px var(--font-body); color: var(--primary-600); }
+.step h3 { margin-top: 21px; font: 700 19px/28.5px var(--font-title); }
+.step p { margin-top: 6px; font-size: 14.5px; line-height: 21.75px; color: var(--primary-600); max-width: 296px; }
+
+.faq { padding: 72px 0 80px; }
+.faq h2 { margin-top: 12px; max-width: 552px; }
+.faq .accordion { margin-top: 24px; max-width: 760px; }
+
+@media (max-width: 1100px) { .about-grid { grid-template-columns: 1fr; } }
+@media (max-width: 800px) { .steps { grid-template-columns: 1fr; } }

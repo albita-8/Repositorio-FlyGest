@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FLYGEST · Gestiones</title>
+  <meta name="description" content="Cuéntanos qué necesitas resolver y te orientamos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/gestiones.css">
+  <script src="../js/guard.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="FLYGEST, inicio">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg></span>
+        <span class="brand-name">FLYGEST</span>
+      </a>
+      <nav aria-label="Principal">
+        <div class="nav-links">
+          <a href="aerolineas.html">Aerolíneas</a>
+          <a href="gestiones.html" aria-current="page">Gestiones</a>
+          <a href="sobre-nosotros.html">Sobre nosotros</a>
+        </div>
+      </nav>
+      <a class="btn btn-primary nav-cta" href="login.html">Iniciar sesión →</a>
+    </div>
+  </header>
+
+  <main class="consult">
+    <div class="container consult-grid" style="width:min(1180px,100% - 48px)">
+      <div class="consult-copy">
+        <span class="eyebrow">Empieza aquí</span>
+        <h1 class="h-title">Cuéntanos qué necesitas resolver.</h1>
+        <p class="lead">Reúne los datos de tu vuelo y describe tu duda. Te ayudamos a entender las opciones y a preparar tu gestión.</p>
+        <h2>A mano, si los tienes:</h2>
+        <ul class="checklist">
+          <li>El nombre de la aerolínea</li>
+          <li>El número y la fecha de tu vuelo</li>
+          <li>La duda o el trámite que quieres hacer</li>
+        </ul>
+        <div class="info-box">
+          <strong>ⓘ Orientación, no confirmación</strong>
+          <p>Los cambios y las autorizaciones dependen de tu aerolínea. FLYGEST no accede a sus sistemas ni modifica tu reserva.</p>
+        </div>
+      </div>
+
+      <section class="form-panel" aria-labelledby="form-title">
+        <div class="form-head"><h2 id="form-title">¿Cuál es tu duda?</h2><small>* Campos obligatorios</small></div>
+        <form id="consult-form" novalidate>
+          <div class="form-grid">
+            <div class="field"><label for="aerolinea">Aerolínea *</label>
+              <select class="input" id="aerolinea" required><option value="" selected disabled>Selecciona tu aerolínea</option><option>Ryanair</option><option>easyJet</option><option>Vueling</option><option>Wizz Air</option><option>Air Europa</option><option>British Airways</option></select></div>
+            <div class="field"><label for="vuelo">Número de vuelo</label>
+              <input class="input" id="vuelo" type="text" placeholder="Ej. IB1234"></div>
+            <div class="field"><label for="fecha">Fecha del vuelo</label>
+              <input class="input" id="fecha" type="date"></div>
+            <div class="field"><label for="tema">Tema de la consulta *</label>
+              <select class="input" id="tema" required><option value="" selected disabled>Selecciona un tema</option><option>Equipaje</option><option>Cambios de vuelo</option><option>Cancelaciones</option><option>Check-in</option><option>Documentación</option><option>Retrasos e incidencias</option></select></div>
+            <div class="field full"><label for="duda">Describe tu duda *</label>
+              <textarea class="input" id="duda" placeholder="Ej. Quiero saber si puedo llevar una maleta de cabina y qué debo revisar en mi tarifa." required></textarea>
+              <p class="hint">No incluyas contraseñas, datos de pago ni documentos de identidad.</p></div>
+            <div class="field full"><label for="correo">Correo electrónico *</label>
+              <input class="input" id="correo" type="email" placeholder="tu@email.com" required>
+              <p class="hint">Para recibir información relacionada con tu consulta.</p></div>
+            <label class="consent full"><input type="checkbox" id="consent" required><span>He leído la política de privacidad y acepto el uso de mis datos para atender esta consulta.</span></label>
+          </div>
+          <div class="form-foot">
+            <small>Sin datos de pago.</small>
+            <button class="btn btn-primary" type="submit">Enviar mi consulta →</button>
+          </div>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg></span><span class="brand-name">FLYGEST</span></a>
+          <p class="footer-tagline">Menos vueltas para entender tu vuelo. Un punto de partida para tus dudas y gestiones.</p>
+        </div>
+        <div class="footer-col"><h3>Explora</h3><ul>
+          <li><a href="aerolineas.html">Consulta tu vuelo</a></li>
+          <li><a href="gestiones.html">Gestiones habituales</a></li>
+          <li><a href="sobre-nosotros.html">Cómo funciona</a></li></ul></div>
+        <div class="footer-col"><h3>Ayuda</h3><ul>
+          <li><a href="index.html#recursos">Centro de ayuda</a></li>
+          <li><a href="sobre-nosotros.html#preguntas">Preguntas frecuentes</a></li>
+          <li><a href="gestiones.html">Contacto</a></li></ul></div>
+        <div class="footer-col"><h3>Información legal</h3><ul>
+          <li><a href="#">Privacidad</a></li>
+          <li><a href="#">Cookies</a></li>
+          <li><a href="#">Aviso legal</a></li></ul></div>
+      </div>
+      <div class="footer-legal">
+        <span>© 2026 FLYGEST</span>
+        <span>Servicio independiente. Las condiciones y decisiones corresponden a cada aerolínea.</span>
+        <span>Español</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../js/gestiones.js"></script>
+</body>
+</html>
